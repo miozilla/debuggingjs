@@ -64,5 +64,3 @@ debuggingjs : | Temperature API | Building &amp; Debugging Cloud Functions for N
 ![debuggingjs021.png](./media/debuggingjs021.png)
 
 ![debuggingjs022.png](./media/debuggingjs022.png)
-
-![debuggingjs023.png](./media/debuggingjs023.png)
